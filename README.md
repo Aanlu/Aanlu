@@ -74,12 +74,17 @@ practice architecture, memory safety, and release engineering at the same time.
 - [bayes](https://github.com/Aanlu/bayes) and
   [PaginaML](https://github.com/Aanlu/PaginaML) — JavaScript explorations
   around machine-learning ideas.
+- [WebApiVentas](https://github.com/Aanlu/WebApiVentas) — C# ASP.NET Core Web
+  API with controllers, models, socket services and SQL Server access.
+- [Painturillo_Game](https://github.com/Aanlu/Painturillo_Game) — multiplayer
+  drawing game with Node.js, Express and Socket.io.
 
 ## Skills demonstrated
 
 **Languages and tools**
-C99, C++, Java, Python, Kotlin, Bash, PowerShell, CMake, Ninja, MSVC,
-GCC/MinGW, CTest, Git, GitHub Actions, Docker, GTK.
+C99, C++, C#, Java, Python, Kotlin, Bash, PowerShell, ASP.NET Core, Node.js,
+Express, Socket.io, CMake, Ninja, MSVC, GCC/MinGW, CTest, Git, GitHub Actions,
+Docker, GTK.
 
 **Systems and infrastructure**
 Win32 API, Windows Server, Ubuntu Server, DNS, DHCP, FTP/FTPS, mobile profiles,
@@ -112,7 +117,8 @@ de sistemas, la arquitectura de software y las herramientas que hacen que un
 proyecto sea mantenible. En [EFOR](https://github.com/Aanlu/EFOR) practico C,
 diseño modular, pruebas automáticas y un flujo de GitHub ordenado con issues,
 PRs y milestones. También tengo proyectos públicos de compiladores, análisis,
-administración de sistemas y Android.
+administración de sistemas, Android, una API en C# y un juego multijugador con
+Node.js.
 
 ## Let's connect
 
