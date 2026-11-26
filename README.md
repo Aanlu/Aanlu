@@ -62,11 +62,24 @@ practice architecture, memory safety, and release engineering at the same time.
 - Issues, labels, milestones and comments are used as a real project record,
   not just as a checklist.
 
+## More public work
+
+- [Compilador](https://github.com/Aanlu/Compilador) — C++/GTK project built
+  around the phases of a compiler.
+- [AnalizadorS](https://github.com/Aanlu/AnalizadorS) — Java analyzer project.
+- [Admin_Sistemas](https://github.com/Aanlu/Admin_Sistemas) — PowerShell
+  system-administration work; one of my most-starred repositories.
+- [AndroidNativo_Praticas](https://github.com/Aanlu/AndroidNativo_Praticas) —
+  Kotlin Android practice.
+- [bayes](https://github.com/Aanlu/bayes) and
+  [PaginaML](https://github.com/Aanlu/PaginaML) — JavaScript explorations
+  around machine-learning ideas.
+
 ## Skills demonstrated
 
 **Languages and tools**
-C99, C++, Java, Python, Bash, CMake, Ninja, MSVC, GCC/MinGW, CTest, Git,
-GitHub Actions, Docker.
+C99, C++, Java, Python, Kotlin, Bash, PowerShell, CMake, Ninja, MSVC,
+GCC/MinGW, CTest, Git, GitHub Actions, Docker, GTK.
 
 **Systems and infrastructure**
 Win32 API, Windows Server, Ubuntu Server, DNS, DHCP, FTP/FTPS, mobile profiles,
@@ -98,7 +111,8 @@ Soy estudiante de Ingeniería de Software en México. Me interesa la programaci�
 de sistemas, la arquitectura de software y las herramientas que hacen que un
 proyecto sea mantenible. En [EFOR](https://github.com/Aanlu/EFOR) practico C,
 diseño modular, pruebas automáticas y un flujo de GitHub ordenado con issues,
-PRs y milestones.
+PRs y milestones. También tengo proyectos públicos de compiladores, análisis,
+administración de sistemas y Android.
 
 ## Let's connect
 
