@@ -1,68 +1,107 @@
 <div align="center">
-  <a href="https://github.com/Aanlu">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&width=500&lines=Hi%2C+I'm+Aanlu!+%F0%9F%91%8B;Building+systems+for+fun+%26+learning;Exploring+low-level+architecture" alt="Typing SVG" />
-  </a>
-  <p><i>Building systems, understanding low-level code, and exploring how things work under the hood just for the thrill of learning.</i></p>
-  
-  <a href="mailto:luisantonio6641@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/luis-antonio-cazares-s%C3%A1nchez-b389a9311/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  
-  <br><br>
-  <p>⬇️ <b>Scroll down for the Spanish version!</b> ⬇️</p>
+
+# Aanlu
+
+**Software Engineering Student | Systems Programming & Developer Tooling**
+
+Mexico · [GitHub](https://github.com/Aanlu) · [Email](mailto:luisantonio6641@gmail.com) · [LinkedIn](https://www.linkedin.com/in/luis-antonio-cazares-s%C3%A1nchez-b389a9311/)
+
+I build small, well-structured software to understand how things work under the
+hood. My focus is low-level C, operating-system interfaces, and the engineering
+habits that keep a project understandable as it grows.
+
 </div>
 
 ---
 
-## 🇬🇧 Welcome to my digital workspace
+## What I bring
 
-I am a Software Engineering student driven by pure curiosity. I build things simply because I want to understand how they work under the hood—ranging from low-level systems to full server infrastructures. I code out of passion, constant study, and the sheer fun of solving complex engineering puzzles.
+- **Systems programming in C99:** explicit state, bounded buffers, and careful
+  handling of strings and process lifecycle.
+- **Architecture with boundaries:** platform-specific code stays behind
+  interfaces, so the core can be reasoned about independently.
+- **Verification:** automated tests with CTest, plus manual checks in a real
+  terminal when behavior is user-facing.
+- **Professional Git workflow:** issue-driven development, small pull requests,
+  Conventional Commits, milestones, labels, and protected `main`.
+- **Documentation that scales:** README, contributing guide, code of conduct,
+  issue templates, and pull request template.
 
-### 🚀 What I'm Currently Working On
-* **EFOR (In Progress):** A custom command-line file explorer written from scratch in C. I am developing it to deeply understand memory buffers, terminal rendering, and state-reconciliation patterns between user input and the operating system's raw file system.
+## Selected project: EFOR
 
-### 💻 Projects & Experience Highlights
-* **Compiler Construction:** Building a basic compiler from scratch, scaling it step-by-step into a comprehensive tool.
-* **Systems Administration & Infrastructure:** Deployed and secured multi-platform enterprise services across Windows Server and Ubuntu Server (DNS, DHCP, FTP/FTPS, mobile profiles, and MFA/OTP authentication via mobile tokens).
-* **IoT & Computational Logic:** Android + Arduino Bluetooth integrations with optimized data streams, alongside a Turing Machine Simulator in JavaFX.
+[EFOR](https://github.com/Aanlu/EFOR) is a modular terminal file explorer in C
+with a platform-agnostic core and a Win32 backend. It is the project where I
+practice architecture, memory safety, and release engineering at the same time.
 
-### 🛠️ Tech Stack & Tools
+[![CI](https://github.com/Aanlu/EFOR/actions/workflows/ci.yml/badge.svg)](https://github.com/Aanlu/EFOR/actions/workflows/ci.yml)
+![License](https://img.shields.io/github/license/Aanlu/EFOR)
+![Language](https://img.shields.io/github/languages/top/Aanlu/EFOR)
+![Last Commit](https://img.shields.io/github/last-commit/Aanlu/EFOR)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</div>
+### What is implemented
 
----
+- Blocking, event-driven console input with no busy-waiting loop.
+- A custom command parser and executor: `:mkdir`, `:touch`, `:delete`,
+  `:rename` and `:cd`, with visible confirmation for destructive commands.
+- A footer that renders command results and `y/n` prompts from application
+  state, instead of embedding rules in the renderer.
+- Timestamped, append-only logging to `debug.log`.
+- Seven automated tests covering paths, logger, parser, state, process
+  lifecycle, input errors, and redirected stdin.
+- CI on `windows-latest` that builds and tests both Debug and Release.
+- Verified with MSVC and GCC/MinGW; both toolchains build with 7/7 tests passing.
 
-## 🇪🇸 Bienvenido a mi espacio de trabajo
+### Engineering decisions worth noting
 
-Soy un estudiante de Ingeniería de Software impulsado por la pura curiosidad. Construyo software simplemente porque quiero entender cómo funcionan las cosas por dentro, desde sistemas de bajo nivel hasta infraestructuras de servidores completas. Programo por pasión, por estudio constante y por el simple gusto de resolver rompecabezas de ingeniería complejos.
+- [PR #5](https://github.com/Aanlu/EFOR/pull/5): event-driven core, logging and
+  input fixes delivered as a traceable merge commit.
+- [PR #16](https://github.com/Aanlu/EFOR/pull/16): removed GCC
+  `-Werror=format-truncation` failures by bounding copies explicitly.
+- [PR #18](https://github.com/Aanlu/EFOR/pull/18): completed the English UI
+  and updated the tests and documentation with it.
+- Issues, labels, milestones and comments are used as a real project record,
+  not just as a checklist.
 
-### 🚀 Lo que estoy desarrollando actualmente (En proceso)
-* **EFOR (En desarrollo activo):** Un explorador de archivos en línea de comandos escrito desde cero en C. Lo estoy creando para comprender a fondo los búferes de memoria, el renderizado en terminal y los patrones de reconciliación de estado entre las órdenes del usuario y el sistema de archivos real.
+## Skills demonstrated
 
-### 💻 Proyectos y Experiencia Destacada
-* **Construcción de Compiladores:** Desarrollo de un compilador básico desde cero, escalándolo paso a paso hacia una herramienta más completa.
-* **Administración de Sistemas e Infraestructura:** Despliegue y configuración de servicios empresariales multiplataforma en Windows Server y Ubuntu Server (DNS, DHCP, FTP/FTPS, perfiles móviles y autenticación MFA/OTP validada mediante tokens en el celular).
-* **IoT y Lógica Computacional:** Integraciones Android + Arduino vía Bluetooth con optimización de datos, junto con un Simulador de Máquina de Turing en JavaFX.
+**Languages and tools**
+C99, C++, Java, Python, Bash, CMake, Ninja, MSVC, GCC/MinGW, CTest, Git,
+GitHub Actions, Docker.
 
-### 🛠️ Tecnologías y Herramientas
+**Systems and infrastructure**
+Win32 API, Windows Server, Ubuntu Server, DNS, DHCP, FTP/FTPS, mobile profiles,
+MFA/OTP token flows, Android + Arduino Bluetooth integrations.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</div>
+**Practices**
+Modular design, platform abstraction, memory-safe string handling, state
+machines, unit and integration testing, CI, documentation, issue-driven
+development, clean commit history.
+
+## How I work
+
+1. Write a focused issue with acceptance criteria before changing code.
+2. Work on one branch and one pull request per issue.
+3. Keep commits small and explain the reason in the body.
+4. Run build and tests before marking a PR ready.
+5. Update documentation in the same change when behavior changes.
+
+## Currently learning
+
+- `ENABLE_WINDOW_INPUT` and reliable console resize handling.
+- Dynamic, size-aware rendering with scroll and dirty flags.
+- Command history with arrow keys.
+- Release engineering: changelog, versioning and tagged pre-releases.
+
+## Español
+
+Soy estudiante de Ingeniería de Software en México. Me interesa la programación
+de sistemas, la arquitectura de software y las herramientas que hacen que un
+proyecto sea mantenible. En [EFOR](https://github.com/Aanlu/EFOR) practico C,
+diseño modular, pruebas automáticas y un flujo de GitHub ordenado con issues,
+PRs y milestones.
+
+## Let's connect
+
+I am interested in systems programming, developer tooling, and infrastructure
+work where correctness and clarity matter. Feel free to open an issue in EFOR
+or reach out through email or LinkedIn.
